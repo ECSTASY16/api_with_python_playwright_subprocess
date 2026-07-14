@@ -1,0 +1,2 @@
+<APIResponse url='https://simple-grocery-store-api.click/products' status=200 status_text='OK'>
+Size of the list:  20

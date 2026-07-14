@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"Update user role using authenticated token and data from JSON file","399","test_update_user_role","","2026-04-08","passed","2026-04-08","","UserLogin","",""
+"Verify login returns status 200 and a valid token","14","test_userlogin","","2026-04-08","passed","2026-04-08","","UserLogin","",""

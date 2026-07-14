@@ -1,0 +1,3 @@
+Loading data from JSON: {'userId': 8, 'firstName': 'Pranay', 'lastName': 'Rahate', 'emailId': 'pranay.rahate@thomsonreuters.com', 'mappedId': '', 'isActive': 1, 'roleId': 2, 'location': 'OnShore'}
+Response status: 200
+Response body: {"success":true,"message":""}

@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find \"C:\\\\Users\\\\6124529\\\\PycharmProjects\\\\API\" -name \"*.sh\" -o -name \"Makefile\" -o -name \"*.bat\" 2>/dev/null | grep -v \".venv\")",
+      "Bash(pytest Anonymization/test_userlogin.py -v)",
+      "Bash(python -m pytest \"C:\\\\Users\\\\6124529\\\\PycharmProjects\\\\API\\\\Anonymization_api\\\\UserLogin.py\" -v -s)",
+      "Bash(cd C:/Users/6124529/PycharmProjects/API && source .venv/Scripts/activate && pytest Anonymization_api/UserLogin.py -v)",
+      "Bash(source .venv/Scripts/activate && pytest Anonymization_api/UserLogin.py -v)",
+      "Bash(pytest Anonymization_api/UserLogin.py -v)",
+      "Bash(cd Anonymization_api && pytest UserLogin.py -v)",
+      "Bash(pwd && cd C:/Users/6124529/PycharmProjects/API/Anonymization_api && pytest UserLogin.py -v)",
+      "Bash(pytest C:/Users/6124529/PycharmProjects/API/Anonymization_api/UserLogin.py -v)",
+      "Bash(cd C:/Users/6124529/PycharmProjects/API/Anonymization_api && source ../.venv/Scripts/activate && pytest UserLogin.py -v)",
+      "Bash(cd C:/Users/6124529/PycharmProjects/API/rought && rm -f subprocess.pyc __pycache__/subprocess.*.pyc 2>/dev/null; python run_subprocess.py)",
+      "Bash(cd C:/Users/6124529/PycharmProjects/API/rought && python run_subprocess.py)",
+      "Bash(cd C:/Users/6124529/PycharmProjects/API/rought && rmdir new_folder 2>/dev/null; python run_subprocess.py)"
+    ]
+  }
+}

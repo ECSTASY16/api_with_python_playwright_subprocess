@@ -1,0 +1,4 @@
+<APIResponse url='http://localhost:8080/api/users/11' status=304 status_text=''>
+Status: 304
+Headers: {'date': 'Sat, 28 Mar 2026 07:20:12 GMT'}
+Body: 

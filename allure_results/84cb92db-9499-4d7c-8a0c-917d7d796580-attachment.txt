@@ -1,0 +1,43 @@
+<APIResponse url='https://simple-grocery-store-api.click/products' status=200 status_text='OK'>
+Size of the list:  20
+1 1225
+2 1709
+3 1710
+4 2177
+5 2585
+6 3486
+7 3674
+8 4641
+9 4643
+10 4646
+11 4875
+12 5477
+13 5478
+14 5499
+15 5774
+16 5851
+17 6483
+18 6543
+19 7395
+20 8554
+Product in stock and found at 0 in the list
+Product in stock and found at 1 in the list
+Product in stock and found at 2 in the list
+Product in stock and found at 3 in the list
+Product in stock and found at 4 in the list
+Product in stock and found at 5 in the list
+Product in stock and found at 6 in the list
+Product in stock and found at 7 in the list
+Product in stock and found at 8 in the list
+Product in stock and found at 9 in the list
+Product in stock and found at 10 in the list
+Product in stock and found at 11 in the list
+Product in stock and found at 12 in the list
+Product in stock and found at 13 in the list
+Product in stock and found at 14 in the list
+Product in stock and found at 15 in the list
+Product in stock and found at 16 in the list
+Product in stock and found at 17 in the list
+Product in stock and found at 18 in the list
+Product in stock and found at 19 in the list
+Terminating...
